@@ -14,7 +14,7 @@ layout of the Microcord plugins collection.
 | ReviewDB | [reviewdb](reviewdb) | 685.3 KiB |
 | Translate | [translate](translate) | 29.1 KiB |
 | Last.fm Rich Presence | [lastfm](lastfm) | 34.3 KiB |
-| SuperPlugin | [superplugin](superplugin) | 46.1 KiB |
+| SuperPlugin | [superplugin](superplugin) | 63.4 KiB |
 
 Both Emoji Replace variants contain all 13 packs. Full uses higher-resolution
 artwork. They share a package and signing identity, so installing one replaces the
