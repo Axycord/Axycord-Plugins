@@ -138,6 +138,23 @@
       "size": 35146,
       "signerSha256": "76b3e4048dc864b09ea7e6f118beb93beb7697e3305504a0443538f42a133468",
       "sourceUrl": "https://github.com/mmaarij123/axycord-lastfm/tree/57d093d52df13de00cead8547b42a8143206e3e5"
+    },
+    {
+      "id": "dev.superplugin.axycord",
+      "packageName": "dev.superplugin.axycord",
+      "name": "SuperPlugin",
+      "description": "Toggle Custom RPC, Force Owner Crown, Member Count, Mention Avatars, Server Info and Server List Indicators in one plugin.",
+      "authors": [
+        "Maarij"
+      ],
+      "versionCode": 1,
+      "versionName": "1.0",
+      "pluginApiMinimum": 3,
+      "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v1.0/SuperPlugin-1.0.apk",
+      "sha256": "c4965ac5919b0943cf565c6a68d847bebffd045db9661961159815f89ea73048",
+      "size": 47652,
+      "signerSha256": "8d73ef490a08d311c617b8ac38d30ae83fdcfb1cc003bb7082a3e806f2eb044c",
+      "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/307399e67090e2d8dacaea1e4379ff24db71cba6"
     }
   ]
 }
