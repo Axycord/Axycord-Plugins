@@ -14,6 +14,7 @@ layout of the Microcord plugins collection.
 | ReviewDB | [reviewdb](reviewdb) | 685.3 KiB |
 | Translate | [translate](translate) | 29.1 KiB |
 | Last.fm Rich Presence | [lastfm](lastfm) | 34.3 KiB |
+| SuperPlugin | [superplugin](superplugin) | 46.6 KiB |
 
 Both Emoji Replace variants contain all 13 packs. Full uses higher-resolution
 artwork. They share a package and signing identity, so installing one replaces the
@@ -47,7 +48,7 @@ The app reads the `builds` branch through:
 https://cdn.jsdelivr.net/gh/Axycord/Axycord-Plugins@builds/plugins.json
 
 [third-party.json](third-party.json) uses the same catalog-entry format as the
-upstream collection. Its eight listings reference the original maintainer release
+upstream collection. Its nine listings reference the original maintainer release
 APKs. Each is pinned to a versioned URL, exact byte size, SHA-256, signing certificate,
 package name, plugin ID, API level and version. No APK is re-signed for this catalog.
 Emoji listings additionally carry `variant: compressed` or `variant: full`.
@@ -108,7 +109,8 @@ by Git. To regenerate artwork from the pinned vendor source instead, follow
 
 The collection tooling is GPL-3.0-only; see [LICENSE](LICENSE). APlatformIndicators,
 Emoji Replace and Permissions Viewer retain their MIT licenses. Message Logger,
-ReviewDB and Last.fm retain GPL-3.0; Translate retains CC BY-NC-SA 4.0. Individual
+ReviewDB and Last.fm retain GPL-3.0. Translate retains CC BY-NC-SA 4.0.
+SuperPlugin uses AGPL-3.0-only. Individual
 LICENSE and NOTICE files record original credits and template-file provenance.
 Gradle Wrapper retains Apache-2.0. Axycord and its SDK are distributed separately
 under AGPL-3.0-only. See [NOTICE.md](NOTICE.md) for the exact source snapshots.

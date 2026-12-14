@@ -36,3 +36,8 @@ and update instructions are documented in CONTRIBUTING.md.
 - `lastfm`: https://github.com/mmaarij123/axycord-lastfm/tree/57d093d52df13de00cead8547b42a8143206e3e5 .
 
 These ports originate in the same pinned Microcord collection above and use the Axycord template. Message Logger, ReviewDB and Last.fm retain GPL-3.0; Translate retains Tyman's CC BY-NC-SA 4.0 attribution and terms. Their individual notices and licenses are also included in the release APKs.
+
+## SuperPlugin
+
+The official [SuperPlugin](superplugin) module tracks [Maarij’s signed 1.0 build 2](https://github.com/mmaarij123/SuperPlugin/tree/532f6f1a85456fc1bf698035829e4d3062d3951a).
+Original Kotlin code uses AGPL-3.0-only. See the [module notices](superplugin/NOTICE.md) for the Axycord template and Vencord feature references.

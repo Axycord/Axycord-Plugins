@@ -1,0 +1,83 @@
+import java.util.Properties
+
+plugins {
+    alias(libs.plugins.android.application)
+    id("mmaarij.axycord.plugin")
+}
+
+val releaseSigningFile = file("keystore.properties")
+val releaseSigning = Properties().apply {
+    if (releaseSigningFile.exists()) releaseSigningFile.inputStream().use(::load)
+}
+
+axycordPlugin {
+    id.set("mmaarij123.axycord.superplugin")
+    entrypoint.set("mmaarij123.axycord.superplugin.SuperPlugin")
+    description.set("Custom RPC, owner crowns, member counts, mention avatars, server info and sidebar indicators.")
+    // Plugin API levels, independent of the app's versionName and SDK artifact version.
+    axycordVersionMinimum.set(3)
+    axycordVersionMaximumExclusive.set(4)
+    usesResources.set(false)
+    async()
+}
+
+android {
+    namespace = "mmaarij123.axycord.superplugin"
+    compileSdk {
+        version = release(37)
+    }
+
+    defaultConfig {
+        applicationId = "mmaarij123.axycord.superplugin"
+        minSdk = 23
+        targetSdk = 36
+        versionCode = 2
+        versionName = "1.0"
+    }
+
+    signingConfigs {
+        if (releaseSigningFile.exists()) create("release") {
+            storeFile = rootProject.file(releaseSigning.getProperty("storeFile"))
+            storePassword = releaseSigning.getProperty("storePassword")
+            keyAlias = releaseSigning.getProperty("keyAlias")
+            keyPassword = releaseSigning.getProperty("keyPassword")
+        }
+    }
+
+    buildTypes {
+        getByName("release") {
+            signingConfig = signingConfigs.findByName("release")
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+    testOptions.unitTests.isIncludeAndroidResources = true
+    lint {
+        checkOnly += setOf("NewApi")
+        fatal += "NewApi"
+    }
+}
+
+dependencies {
+    val checkout = providers.gradleProperty("axycordCheckout").orNull
+    if (checkout != null) {
+        val sdk = rootProject.file(checkout).resolve("build/plugin-sdk/axycord-plugin-api-1.0.6.jar")
+        require(sdk.isFile) { "Generate the local SDK first: scripts/build.sh pluginSdkJar" }
+        compileOnly(files(sdk))
+    } else {
+        compileOnly("mmaarij.axycord:plugin-api:1.0.6")
+    }
+    compileOnly(kotlin("stdlib"))
+    compileOnly(libs.rxjava)
+    compileOnly("androidx.core:core:1.16.0") { isTransitive = false }
+    compileOnly("androidx.recyclerview:recyclerview:1.4.0") { isTransitive = false }
+    testImplementation("mmaarij.axycord:plugin-api:1.0.6")
+    testImplementation(kotlin("stdlib"))
+    testImplementation(libs.rxjava)
+    testImplementation("androidx.recyclerview:recyclerview:1.4.0")
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.robolectric:robolectric:4.17")
+}
