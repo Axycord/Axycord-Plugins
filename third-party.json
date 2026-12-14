@@ -145,13 +145,13 @@
     "authors": [
       "Maarij"
     ],
-    "versionCode": 2,
-    "versionName": "1.0",
+    "versionCode": 3,
+    "versionName": "1.0.1",
     "pluginApiMinimum": 3,
-    "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v1.0-r2/SuperPlugin-1.0.apk",
-    "sha256": "e56a9c9ab55be25c3c2ac443fb2dadcd5e0702e6bddd04e06cba81ccf44f0a04",
-    "size": 47668,
+    "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v1.0.1/SuperPlugin-1.0.1.apk",
+    "sha256": "bdf7737a6227e1d280325395ee855e885f8b1603261fa0e87138a02787d6844b",
+    "size": 47224,
     "signerSha256": "8d73ef490a08d311c617b8ac38d30ae83fdcfb1cc003bb7082a3e806f2eb044c",
-    "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/532f6f1a85456fc1bf698035829e4d3062d3951a"
+    "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/6d798fcfa7a015023d82389cfb99b56a770a5226"
   }
 ]

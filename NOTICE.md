@@ -39,5 +39,5 @@ These ports originate in the same pinned Microcord collection above and use the 
 
 ## SuperPlugin
 
-The official [SuperPlugin](superplugin) module tracks [Maarij’s signed 1.0 build 2](https://github.com/mmaarij123/SuperPlugin/tree/532f6f1a85456fc1bf698035829e4d3062d3951a).
+The official [SuperPlugin](superplugin) module tracks [Maarij’s signed 1.0.1](https://github.com/mmaarij123/SuperPlugin/tree/6d798fcfa7a015023d82389cfb99b56a770a5226).
 Original Kotlin code uses AGPL-3.0-only. See the [module notices](superplugin/NOTICE.md) for the Axycord template and Vencord feature references.
