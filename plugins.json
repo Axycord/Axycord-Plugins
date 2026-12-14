@@ -143,18 +143,18 @@
       "id": "mmaarij123.axycord.superplugin",
       "packageName": "mmaarij123.axycord.superplugin",
       "name": "SuperPlugin",
-      "description": "Toggle Custom RPC, Force Owner Crown, Member Count, Mention Avatars, Server Info and Server List Indicators in one plugin.",
+      "description": "Toggle Custom RPC, Force Owner Crown, Member Count, Mention Avatars, Server Info, Server List Indicators and Font Changer with Google Fonts.",
       "authors": [
         "Maarij"
       ],
-      "versionCode": 3,
-      "versionName": "1.0.1",
+      "versionCode": 4,
+      "versionName": "2.0",
       "pluginApiMinimum": 3,
-      "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v1.0.1/SuperPlugin-1.0.1.apk",
-      "sha256": "bdf7737a6227e1d280325395ee855e885f8b1603261fa0e87138a02787d6844b",
-      "size": 47224,
+      "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v2.0/SuperPlugin-2.0.apk",
+      "sha256": "36620deb17f106353771ae7086c88bc7b07f73dfd6d6ea8e45e1f3334c7a8309",
+      "size": 64890,
       "signerSha256": "8d73ef490a08d311c617b8ac38d30ae83fdcfb1cc003bb7082a3e806f2eb044c",
-      "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/6d798fcfa7a015023d82389cfb99b56a770a5226"
+      "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/7db0ef78b004d1647cc0d45113cf1c48f15b1c68"
     }
   ]
 }
