@@ -147,14 +147,14 @@
       "authors": [
         "Maarij"
       ],
-      "versionCode": 9,
-      "versionName": "4.3",
+      "versionCode": 10,
+      "versionName": "4.3.1",
       "pluginApiMinimum": 3,
-      "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v4.3/SuperPlugin-4.3.apk",
-      "sha256": "146acd13b4be7c0c488f465ac202d73dc9af85e7c29ce7c1b5ade5e9ad408ae6",
-      "size": 221541,
+      "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v4.3.1/SuperPlugin-4.3.1.apk",
+      "sha256": "07abb74c0020a1b74196e476826cb0c54284535c3912b504fa5d932d1c91a4a2",
+      "size": 242963,
       "signerSha256": "8d73ef490a08d311c617b8ac38d30ae83fdcfb1cc003bb7082a3e806f2eb044c",
-      "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/cfa7907b958651cbb20e18379419956df74b8405"
+      "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/d1297630ac32bdfb839f8d15397515ae70b4569c"
     }
   ]
 }
