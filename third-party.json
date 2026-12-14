@@ -141,17 +141,17 @@
     "id": "mmaarij123.axycord.superplugin",
     "packageName": "mmaarij123.axycord.superplugin",
     "name": "SuperPlugin",
-    "description": "Toggle Custom RPC, Force Owner Crown, Member Count, Mention Avatars, Server Info, Server List Indicators and Font Changer with Google Fonts.",
+    "description": "Customize Axycord with voice note downloads, Mention Guard, Google Fonts, rich presence, server details and more.",
     "authors": [
       "Maarij"
     ],
-    "versionCode": 4,
-    "versionName": "2.0",
+    "versionCode": 5,
+    "versionName": "3.0",
     "pluginApiMinimum": 3,
-    "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v2.0/SuperPlugin-2.0.apk",
-    "sha256": "36620deb17f106353771ae7086c88bc7b07f73dfd6d6ea8e45e1f3334c7a8309",
-    "size": 64890,
+    "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v3.0/SuperPlugin-3.0.apk",
+    "sha256": "1a2face76e6a3b3e0bc9c3cab03e8db8fb9091fbef11d6a94aab950a23b7fb8c",
+    "size": 76510,
     "signerSha256": "8d73ef490a08d311c617b8ac38d30ae83fdcfb1cc003bb7082a3e806f2eb044c",
-    "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/7db0ef78b004d1647cc0d45113cf1c48f15b1c68"
+    "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/3b248a93c2dd37592bb838ba070cd63625ec2b95"
   }
 ]
