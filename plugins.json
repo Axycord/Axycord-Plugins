@@ -143,18 +143,18 @@
       "id": "mmaarij123.axycord.superplugin",
       "packageName": "mmaarij123.axycord.superplugin",
       "name": "SuperPlugin",
-      "description": "Customize Axycord with organized settings, inline message filters, NSFW media reveal, Google Fonts, custom presence, voice note downloads, and more.",
+      "description": "Customize Axycord with organized settings, inline message filters, NSFW media reveal, Google Fonts, custom presence, profile badges, voice note downloads, and voice join/leave sounds.",
       "authors": [
         "Maarij"
       ],
-      "versionCode": 8,
-      "versionName": "4.2",
+      "versionCode": 9,
+      "versionName": "4.3",
       "pluginApiMinimum": 3,
-      "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v4.2/SuperPlugin-4.2.apk",
-      "sha256": "65c561f56c9cc9e15e3f1fa8e874c4c0e998134b19bf76e6361ec578a4b775e5",
-      "size": 81503,
+      "apkUrl": "https://github.com/mmaarij123/SuperPlugin/releases/download/v4.3/SuperPlugin-4.3.apk",
+      "sha256": "146acd13b4be7c0c488f465ac202d73dc9af85e7c29ce7c1b5ade5e9ad408ae6",
+      "size": 221541,
       "signerSha256": "8d73ef490a08d311c617b8ac38d30ae83fdcfb1cc003bb7082a3e806f2eb044c",
-      "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/7ed6378a38281f72244ab18d1c602cfee89a4dde"
+      "sourceUrl": "https://github.com/mmaarij123/SuperPlugin/tree/cfa7907b958651cbb20e18379419956df74b8405"
     }
   ]
 }
