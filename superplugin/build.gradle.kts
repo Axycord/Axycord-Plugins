@@ -85,3 +85,9 @@ dependencies {
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.robolectric:robolectric:4.17")
 }
+
+tasks.withType<org.gradle.api.tasks.testing.Test>().configureEach {
+    // Robolectric resolves its Android runtime outside the Gradle repositories.
+    systemProperty("robolectric.dependency.repo.url", "https://repo.maven.apache.org/maven2")
+    testLogging.exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL
+}
